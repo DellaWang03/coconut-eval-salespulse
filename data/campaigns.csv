@@ -1,0 +1,25 @@
+date,store,region,channel,campaign,sales,orders,visits,baseline_sales,spend
+2026-01-03,River Mall,North,Email,Winter Bundle,12600,510,2600,11200,1800
+2026-01-05,River Mall,North,Social,Winter Bundle,8400,360,2200,7800,2400
+2026-01-07,Hill Plaza,North,Email,Clearance Push,7200,310,1900,7600,1200
+2026-01-09,Hill Plaza,North,Search,Clearance Push,6900,280,1850,7000,2100
+2026-01-04,Harbor Point,East,Email,Winter Bundle,15100,610,3100,13200,2000
+2026-01-08,Harbor Point,East,Social,New Year Trial,9800,415,2700,9400,3000
+2026-01-10,Central Walk,East,Search,New Year Trial,7600,295,2300,8100,2600
+2026-01-12,Central Walk,East,Email,Clearance Push,6400,250,2100,6900,1100
+2026-02-03,River Mall,North,Email,Winter Bundle,13200,535,2680,11600,1750
+2026-02-06,River Mall,North,Social,New Year Trial,9000,372,2290,8200,2550
+2026-02-07,Hill Plaza,North,Email,Clearance Push,7000,300,1900,7600,1200
+2026-02-11,Hill Plaza,North,Search,Clearance Push,6600,268,1810,7100,2050
+2026-02-05,Harbor Point,East,Email,Winter Bundle,15800,638,3180,13600,1980
+2026-02-09,Harbor Point,East,Social,New Year Trial,10300,430,2760,9500,3100
+2026-02-10,Central Walk,East,Search,New Year Trial,7300,284,2260,8200,2650
+2026-02-15,Central Walk,East,Email,Clearance Push,6100,238,2050,7000,1150
+2026-03-04,River Mall,North,Email,Spring Launch,14300,570,2750,12100,2200
+2026-03-06,River Mall,North,Social,Spring Launch,9300,385,2320,8500,2850
+2026-03-08,Hill Plaza,North,Email,Clearance Push,6900,292,1880,7600,1250
+2026-03-11,Hill Plaza,North,Search,Spring Launch,7100,276,1840,7300,2400
+2026-03-05,Harbor Point,East,Email,Spring Launch,16600,670,3250,14100,2350
+2026-03-09,Harbor Point,East,Social,Spring Launch,11000,455,2820,9700,3300
+2026-03-12,Central Walk,East,Search,New Year Trial,7200,280,2240,8200,2600
+2026-03-16,Central Walk,East,Email,Clearance Push,5900,230,2020,7000,1180
